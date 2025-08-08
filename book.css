@@ -1,0 +1,166 @@
+  @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+    /* Reset */
+    * {
+      box-sizing: border-box;
+    }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none; /* fully disables overscroll/bounce */
+  touch-action: pan-y; /* allows vertical scroll only, no horizontal bounce */
+    touch-action: pan-x; /* allows vertical scroll only, no horizontal bounce */
+
+  -webkit-overflow-scrolling: touch; /* smooth scrolling on iOS */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #12151f;
+  color: #e0e6f0;
+  display: flex;
+  flex-direction: column; /* column layout */
+}
+
+main {
+  background: rgba(255, 255, 255, 0.07);
+  padding: 1.5rem 2rem; /* smaller padding */
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+  width: 100%;
+  max-width: 400px; /* slightly smaller width */
+  text-align: center;
+  margin: auto; /* centers vertically in flex layout */
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem; /* less gap between fields */
+}
+
+    h1 {
+      font-weight: 700;
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+  color: #ff4b2b;
+    }
+
+    input,
+    button {
+      padding: 0.85rem 1rem;
+      font-size: 1rem;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      transition: 0.3s;
+      font-family: inherit;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="datetime-local"] {
+      background-color: #1a1f29;
+      color: #e0e6f0;
+      border: 1.5px solid #44566c;
+    }
+
+    input::placeholder {
+      color: #8899b3;
+    }
+
+    input:focus {
+      border-color: #ffa534;
+      box-shadow: 0 0 10px #85571f;
+      background-color: #262f44;
+    }
+
+    button {
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+      color: #f0f5ff;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 0 12px #a03d0ccc;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+      transform: scale(1.05);
+    }
+
+    /* Calendly Link Button */
+    .calendly-btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.85rem 2rem;
+      border: 2px solid #ffa534;
+      border-radius: 50px;
+      color: #ffa534;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 0 5px #ffa534;
+      transition: all 0.3s ease;
+    }
+
+    .calendly-btn:hover {
+      color: #f0f5ff;
+      box-shadow: 0 0 18px #ffa534;
+      transform: scale(1.05);
+    }
+
+    /* Navbar Styling */
+    .navbar {
+      width: 100%;
+      height: 65px;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 10;
+  background: linear-gradient(to right, #0f0f0f, #203a43);
+      backdrop-filter: blur(10px);
+    }
+
+    .navbar-brand img.logo-img {
+      height: 40px;
+    }
+
+    .nav-link {
+      color: #e0e6f0 !important;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: #8899b3 !important;
+    }
+
+    .navbar-toggler {
+      border-color: #5c7eff;
+    }
+
+    /* Responsive Navbar */
+    @media (max-width: 768px) {
+      .navbar-nav {
+        background-color: #1a1f29;
+        padding: 1rem;
+        border-radius: 12px;
+      }
+    }
+
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      main {
+        padding: 2rem;
+      }
+
+      .navbar-nav {
+        background-color: #1a1f29;
+        padding: 1rem;
+        border-radius: 12px;
+      }
+    }

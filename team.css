@@ -1,0 +1,205 @@
+
+     body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 2.2;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none; /* fully disables overscroll/bounce */
+  touch-action: pan-y; /* allows vertical scroll only, no horizontal bounce */
+    touch-action: pan-x; /* allows vertical scroll only, no horizontal bounce */
+
+  -webkit-overflow-scrolling: touch; /* smooth scrolling on iOS */
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 65px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    background: linear-gradient(to right, #0f0f0f, #203a43);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    padding: 0 1.5rem;
+}
+
+.navbar-brand img.logo-img {
+    height: 40px;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-link {
+    color: #e0e6f0 !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #8899b3 !important;
+}
+
+.navbar-toggler {
+    border-color: #5c7eff;
+}
+ .btn-primary-glow {
+   background: linear-gradient(to right, #ff416c, #ff4b2b);
+   border: none;
+   color: white;
+   padding: 12px 30px;
+   font-size: 1rem;
+   border-radius: 30px;
+   transition: all 0.3s ease;
+ }
+
+ .btn-primary-glow:hover {
+   opacity: 0.9;
+   transform: scale(1.05);
+ }
+
+/* Team Section */
+.team-section {
+    padding: 6rem 2rem 4rem;
+    text-align: center;
+    background: linear-gradient(to right, #161717, #0c3a49);
+}
+
+.team-section h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #ff4b2b;
+    margin-bottom: 3rem;
+    position: relative;
+    display: inline-block;
+}
+
+.team-section h2::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 4px;
+    background: linear-gradient(to right, #ff4b2b, #ff416c);
+    border-radius: 5px;
+}
+
+.team-members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2.5rem;
+}
+
+.member-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    transition: all 0.3s ease-in-out;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 480px;
+}
+
+.member-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(0, 245, 195, 0.3), 0 0 60px rgba(255, 75, 43, 0.2);
+}
+
+.placeholder-pic {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #fade82, #c0a020);
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.member-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    color: #ff4b2b;
+}
+
+.member-role {
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.member-bio {
+    font-size: 0.95rem;
+    color: white;
+    text-align: left;
+}
+.linkedin-btn {
+    margin-top: 1rem;
+    padding: 8px 16px;
+    background-color: #0077B5;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.linkedin-btn:hover {
+    background-color: #005582;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .team-members {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar-nav {
+        background-color: #1a1f29;
+        padding: 1rem;
+        border-radius: 12px;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .team-section h2 {
+        font-size: 2rem;
+    }
+
+    .member-card {
+        width: 90%;
+        max-width: 360px;
+    }
+}
